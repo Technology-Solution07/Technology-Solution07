@@ -1,6 +1,7 @@
 # Hi, I'm Muhammad Fahd Esmael 👋
 
 **Founder of [Cameron4U](https://cameron4u.com) · AI-native product builder**
+
 Based in Malaysia. I turn a business idea into a live product, from website and mobile app to payments, admin and operations, by directing AI coding tools the way a tech lead directs a team.
 
 ---
@@ -50,10 +51,10 @@ I work with **Claude Code** as my engineering partner. The AI writes most of the
 
 ## 🛠️ Tech stack
 
-**Backend & web:** PHP · Laravel · Livewire · Filament · MySQL · Tailwind CSS · Laravel Reverb (WebSockets)
-**Mobile:** React Native · Expo (EAS builds, OTA updates) · TypeScript · TanStack Query
-**Cloud & tools:** Laravel Cloud · Cloudflare · GitHub · Sentry · Pest · PHPStan
-**Integrations:** Billplz (FPX payments and payouts) · Claude API · WhatsApp Cloud API · Google Cloud Vision (OCR) · Google Maps · Firebase Cloud Messaging · Telegram Bot API
+- **Backend & web:** PHP · Laravel · Livewire · Filament · MySQL · Tailwind CSS · Laravel Reverb (WebSockets)
+- **Mobile:** React Native · Expo (EAS builds, OTA updates) · TypeScript · TanStack Query
+- **Cloud & tools:** Laravel Cloud · Cloudflare · GitHub · Sentry · Pest · PHPStan
+- **Integrations:** Billplz (FPX payments and payouts) · Claude API · WhatsApp Cloud API · Google Cloud Vision (OCR) · Google Maps · Firebase Cloud Messaging · Telegram Bot API
 
 <p>
   <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" alt="Laravel">
